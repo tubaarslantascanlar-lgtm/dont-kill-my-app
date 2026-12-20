@@ -8,6 +8,7 @@ manufacturer:
 ### Lenovo P2
 
 
+
 Lenovo P2 has a very good battery life, but at a cost.
 
 
