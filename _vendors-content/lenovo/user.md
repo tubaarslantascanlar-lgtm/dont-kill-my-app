@@ -1,4 +1,4 @@
----
+lenovo tab m10 the plus---
 manufacturer: 
     - lenovo
 
